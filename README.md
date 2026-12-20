@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=html,css,js,c,cs,java,react,py,dart,flutter,git,github,tailwind,bootstrap,mysql,firebase,mongodb,androidstudio,vscode,visualstudio,figma&theme=dark&perline=13"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,c,cs,java,react,py,dart,flutter,git,github,tailwind,bootstrap,materialui,mysql,firebase,mongodb,androidstudio,vscode,visualstudio,fastapi,figma,php,docker,azure,matlab,nextjs,nodejs,npm,postman,ts&theme=dark&perline=13"/>
  </a>
 </p>
 <table>
